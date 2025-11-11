@@ -1,0 +1,1 @@
+{"version":3,"file":"CreateProductController.d.ts","sourceRoot":"","sources":["../../../src/controllers/product/CreateProductController.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,OAAO,EAAE,QAAQ,EAAE,MAAM,SAAS,CAAC;AAS5C,cAAM,uBAAuB;IACnB,MAAM,CAAC,OAAO,EAAE,OAAO,EAAE,QAAQ,EAAE,QAAQ;CAmCpD;AAED,OAAO,EAAE,uBAAuB,EAAE,CAAC"}
